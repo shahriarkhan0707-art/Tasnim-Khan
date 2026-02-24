@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Tasnim 🌸</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Noto Serif Bengali", serif;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    overflow: hidden;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    position: relative;
+    z-index: 10;
+}
+
+h1 {
+    font-size: 28px;
+    color: #c94f7c;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #444;
+    margin-top: 20px;
+}
+
+.signature {
+    margin-top: 30px;
+    font-style: italic;
+    color: #888;
+}
+
+/* 🌸 Falling Flowers */
+.flower {
+    position: absolute;
+    top: -10px;
+    font-size: 20px;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0.8;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>প্রিয় তাসনিম,</h1>
+    <p>
+        এই বসন্তের অন্তিম আলোয় আমার প্রার্থনা
+        তোমার অন্তরের নিভৃততম কোণে আমার অস্তিত্বটি 
+        নীরব সুরের মতো স্থির হয়ে থাকুক, 
+        সময়ের সকল ক্ষয় অতিক্রম করে চিরস্থায়ী হয়ে।
+        I LOVE YOU WITH ALL I HAVE TASNIM,
+        KEEP ME IN YOUR HEART.
+    </p>
+    <div class="signature">— তোমার 💌</div>
+</div>
+
+<script>
+function createFlower() {
+    const flower = document.createElement("div");
+    flower.classList.add("flower");
+    flower.innerHTML = "🌸";
+    flower.style.left = Math.random() * 100 + "vw";
+    flower.style.animationDuration = (3 + Math.random() * 5) + "s";
+    flower.style.fontSize = (15 + Math.random() * 25) + "px";
+    document.body.appendChild(flower);
+
+    setTimeout(() => {
+        flower.remove();
+    }, 8000);
+}
+
+setInterval(createFlower, 500);
+</script>
+
+</body>
+</html>
